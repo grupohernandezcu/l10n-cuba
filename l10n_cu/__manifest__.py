@@ -8,40 +8,37 @@
 # Julio Smith
 # Segu
 # Javier Escobar
+# Grupo Hernandez S.R.L
 
 {
     'name': 'Cuba - Contabilidad',
-    'version': '18.0',
-    'author': 'Idola Odoo Team, Comunidad cubana de Odoo ',
+    'version': '18.0.1.0',
+    'author': 'Idola Odoo Team, Comunidad cubana de Odoo',
     'category': 'Accounting/Localizations/Account Charts',
     'description': """
-        Cuban charts of accounts.
-            * Defines the following chart of account templates:
-                * Cuban general chart of accounts by 494/2016 modified by 407/2019
-                * Cuban general chart of accounts for Actividad Empresarial
-                * Cuban general chart of accounts for Unidades Presupuestadas de Tratamiento Especial 
-                * Cuban general chart of accounts for Sector Cooperativo Agropecuario y no Agropecuario"
+Cuban charts of accounts (Resolución 494/2016 modificada por 407/2019).
+========================================================================
+
+    * Defines the following chart of account templates:
+        * Cuban general chart of accounts - Common base
+        * Cuban chart of accounts for TCP (Trabajadores por Cuenta Propia) and Cooperatives
+        * Cuban chart of accounts for Private Business Activity
+        * Cuban chart of accounts for Budgeted Units (Public Sector)
+        
+    * Compatible with Odoo 18 new accounting template system
     """,
     'depends': [
         'account',
     ],
     'data': [
-        'data/account_chart_data.xml',        
-        'data/account.account.template-common.csv',
-        'data/account.account.template-tcp.csv',
-        'data/account.account.template-private.csv',
-        'data/account.account.template-public.csv',
-        'data/account_chart_post_data.xml',
-        'data/account_group_template_data.xml',
-         # 'data/account_tax_template_data.xml',
-        # 'data/account_fiscal_position_template_data.xml',
-        # 'data/account_fiscal_position_tax_template_data.xml',
-        # 'data/account_chart_template_data.xml',
-        # 'data/res_cnae_data.xml',
-        "views/account_views.xml",
-        "views/res_company_views.xml",
-        "views/expense_element_views.xml",
-        "security/ir.model.access.csv"
+        # Datos de configuración de vistas y seguridad
+        'views/account_views.xml',
+        'views/res_company_views.xml',
+        'views/expense_element_views.xml',
+        'security/ir.model.access.csv',
     ],
+    'demo': [],
     'license': 'LGPL-3',
+    'auto_install': False,
+    'installable': True,
 }
