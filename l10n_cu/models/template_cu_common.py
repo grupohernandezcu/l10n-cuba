@@ -13,12 +13,12 @@ class AccountChartTemplate(models.AbstractModel):
         """Template de plan de cuentas común para Cuba"""
         return {
             'name': _('Cuba - Plan Común'),
-            'code_digits': 7,
-            'visible': False,  # No visible directamente, sirve como base
-            'property_account_receivable_id': 'account_cu_common_1350020',
-            'property_account_payable_id': 'account_cu_common_4050020',
-            'property_account_expense_categ_id': 'account_cu_common_826',
-            'property_account_income_categ_id': 'account_cu_common_900',
+            'code_digits': '0',
+            'visible': True,  # No visible directamente, sirve como base
+            'property_account_receivable_id': 'cu_1350020',
+            'property_account_payable_id': 'cu_4050020',
+            'property_account_expense_categ_id': 'cu_826',
+            'property_account_income_categ_id': 'cu_900',
         }
 
     @template('cu_common', 'res.company')
@@ -30,14 +30,14 @@ class AccountChartTemplate(models.AbstractModel):
                 'bank_account_code_prefix': '100',
                 'cash_account_code_prefix': '101',
                 'transfer_account_code_prefix': '1099',
-                'account_default_pos_receivable_account_id': 'account_cu_common_1300020',
-                'account_journal_suspense_account_id': 'account_cu_common_6993',
-                'account_journal_payment_debit_account_id': 'account_cu_common_106',
-                'account_journal_payment_credit_account_id': 'account_cu_common_107',
-                'default_cash_difference_expense_account_id': 'account_cu_common_839',
-                'default_cash_difference_income_account_id': 'account_cu_common_924',
-                'account_journal_early_pay_discount_loss_account_id': 'account_cu_common_835',
-                'account_journal_early_pay_discount_gain_account_id': 'account_cu_common_920',
+                'account_default_pos_receivable_account_id': 'cu_1300020',
+                'account_journal_suspense_account_id': 'cu_6993',
+                'account_journal_payment_debit_account_id': 'cu_106',
+                'account_journal_payment_credit_account_id': 'cu_107',
+                'default_cash_difference_expense_account_id': 'cu_839',
+                'default_cash_difference_income_account_id': 'cu_924',
+                'account_journal_early_pay_discount_loss_account_id': 'cu_835',
+                'account_journal_early_pay_discount_gain_account_id': 'cu_920',
             },
         }
 

@@ -27,6 +27,7 @@ Cuban charts of accounts (Resolución 494/2016 modificada por 407/2019).
         
     * Compatible with Odoo 18 new accounting template system
     """,
+    'countries': ['cu'],
     'depends': [
         'account',
     ],
@@ -39,6 +40,6 @@ Cuban charts of accounts (Resolución 494/2016 modificada por 407/2019).
     ],
     'demo': [],
     'license': 'LGPL-3',
-    'auto_install': False,
+    'auto_install': ['account'],
     'installable': True,
 }
